@@ -1,10 +1,10 @@
 # Espoir ADOUWEKONOU
 
-### Founder-minded engineer building cloud products end to end, on the road to solutions architecture
+### Solution architecture in practice: I design, build and run cloud products
 
-I turn a business problem into an architecture, then into a running product: event-driven serverless back ends, AI agent pipelines, web and mobile front ends, and industrial PLM.
+Industry 4.0 engineer. For my own products, I make the architecture decisions: event-driven serverless back ends, data, payments, failure handling and AI agent pipelines.
 
-## Architecture spotlight: flight booking alerts
+## Solution design: flight booking alerts
 
 Detect the moment charter bookings open, then notify every subscriber by email and SMS. *(Service now ended.)*
 
@@ -18,6 +18,8 @@ flowchart LR
   Q -.failures.-> X[[Dead-letter queue]]
   P[Stripe webhook] --> W
 ```
+
+**[Read the case study: decisions and trade-offs](https://github.com/OloToby/case-study-flight-alerts)**
 
 ## Also built
 
