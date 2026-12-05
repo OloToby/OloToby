@@ -15,4 +15,4 @@ I design and ship products end to end, from the business problem to production. 
 
 TypeScript · Python · SQL · React · Cloudflare · Firebase · Supabase · Siemens Teamcenter (Associate certified)
 
-[LinkedIn](https://www.linkedin.com/in/espoiradouwekonou/) · [uhifadhi.com](https://uhifadhi.com)
+[LinkedIn](https://www.linkedin.com/in/espoiradouwekonou/)
