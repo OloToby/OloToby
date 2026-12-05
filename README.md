@@ -21,6 +21,14 @@ flowchart LR
 
 **[Read the case study: decisions and trade-offs](https://github.com/OloToby/case-study-flight-alerts)**
 
+## Try it in your browser
+
+| Demo | What it does |
+|---|---|
+| **[Kpedo](https://olotoby.github.io/kpedo/)** | Tally notebook to cut down smoking, no account ([code](https://github.com/OloToby/kpedo)) |
+| **[Earring Predict](https://earring-predict.vercel.app)** | Measures tempo, levels and structure of a track in the browser ([code](https://github.com/OloToby/earring-predict)) |
+| **[Trend-Gen](https://trend-gen.vercel.app)** | Turns a passage of a track into a vertical video ([code](https://github.com/OloToby/trend-gen)) |
+
 ## Also built
 
 | Product | What makes it interesting |
@@ -31,10 +39,12 @@ flowchart LR
 | **[Public equipment register](https://github.com/OloToby/registre-equipements-publics)** *(prototype)* | QR-based reporting, offline maintenance, unit and end-to-end tests |
 | **UHIFADHI Trace** | Textile traceability, exhibited at VivaTech 2025 |
 
+Design notes for Project Factory, Noulien and Career Match: **[architecture case studies](https://github.com/OloToby/architecture-case-studies)** (English and French).
+
 ## Toolbox
 
 **Cloud** Cloudflare (Workers, D1, KV, Queues, Durable Objects) · Firebase · Supabase  
 **Code** TypeScript · Python · SQL · React · React Native · Next.js  
 **Industry** Siemens Teamcenter (Associate certified) · requirements analysis · change management
 
-[LinkedIn](https://www.linkedin.com/in/espoiradouwekonou/)
+[Portfolio](https://olotoby.github.io/espoir-adouwekonou/) · [LinkedIn](https://www.linkedin.com/in/espoiradouwekonou/)
